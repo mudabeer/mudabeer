@@ -1,0 +1,39 @@
+name: Update Contribution Spectrum
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-spectrum:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Contribution Spectrum SVG
+        env:
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 scripts/update_contribution_spectrum.py
+
+      - name: Commit updated SVG if changed
+        run: |
+          if git diff --quiet assets/contribution-spectrum.svg; then
+            echo "No changes to contribution-spectrum.svg"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-spectrum.svg
+          git commit -m "chore: update contribution spectrum from GitHub"
+          git push
+

@@ -1,30 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="100%" role="img" aria-label="04 // Contribution Spectrum — Temporal Activity Aperture">
-  
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="100%" role="img" aria-label="04 // Contribution Spectrum — mudabeer (147 contributions in the last year)">
   <style>
     .font-display { font-family: 'Mona Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-    .font-body { font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
     .font-mono { font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-    .font-editorial { font-family: 'Newsreader', Georgia, 'Times New Roman', serif; }
-    .font-chalk { font-family: 'Caveat', 'Comic Sans MS', cursive, sans-serif; }
 
-    @keyframes orbit-cw {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    @keyframes orbit-ccw {
-      from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
-    }
     @keyframes dash-flow {
       from { stroke-dashoffset: 0; }
       to { stroke-dashoffset: -120; }
     }
-    @keyframes cursor-blink {
-      0%, 49% { fill: #FFB45C; opacity: 1; }
-      50%, 100% { fill: #FF8C32; opacity: 0.25; }
-    }
     @keyframes node-pulse {
-      0%, 100% { opacity: 0.45; }
+      0%, 100% { opacity: 0.55; }
       50% { opacity: 1; }
     }
     @keyframes scan-sweep {
@@ -33,12 +17,8 @@
       90% { opacity: 0.75; }
       100% { transform: translateX(832px); opacity: 0.25; }
     }
-    .anim-orbit-slow { animation: orbit-cw 68s linear infinite; transform-box: fill-box; transform-origin: center; }
-    .anim-orbit-med { animation: orbit-cw 40s linear infinite; transform-box: fill-box; transform-origin: center; }
-    .anim-orbit-ccw { animation: orbit-ccw 52s linear infinite; transform-box: fill-box; transform-origin: center; }
     .anim-dash-flow { animation: dash-flow 20s linear infinite; }
     .anim-dash-slow { animation: dash-flow 32s linear infinite; }
-    .anim-cursor { animation: cursor-blink 1.4s ease-in-out infinite; }
     .anim-node-1 { animation: node-pulse 6s ease-in-out infinite; }
     .anim-node-2 { animation: node-pulse 6s ease-in-out 2s infinite; }
     .anim-node-3 { animation: node-pulse 6s ease-in-out 4s infinite; }
@@ -46,11 +26,9 @@
   </style>
 
   <defs>
-    
     <pattern id="chalkGrid" width="56" height="56" patternUnits="userSpaceOnUse">
       <path d="M 56 0 L 0 0 0 56" fill="none" stroke="#242424" stroke-opacity="0.55" stroke-width="1"/>
     </pattern>
-
     <pattern id="spectrum-base-grid" width="16" height="16" patternUnits="userSpaceOnUse">
       <rect x="0" y="0" width="12" height="12" rx="2" fill="#111111" stroke="#242424" stroke-width="0.6"/>
     </pattern>
@@ -61,7 +39,7 @@
 
   <text x="16" y="34" class="font-mono" fill="#FF8C32" font-size="11.5" letter-spacing="1.2">04 // CONTRIBUTION SPECTRUM</text>
   <text x="16" y="72" class="font-display" fill="#E8E2DA" font-size="32" font-weight="600" letter-spacing="-0.6">Temporal Activity Aperture</text>
-  <text x="984" y="72" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">52-WEEK SPECTRAL FRAME // LIVE EMBED REGION</text>
+  <text x="984" y="72" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">52-WEEK SPECTRAL FRAME // LIVE GITHUB DATA</text>
 
   <!-- Outer Frame -->
   <rect x="16" y="96" width="968" height="266" rx="2" fill="#030303" stroke="#2A2623" stroke-opacity="0.6" stroke-width="1"/>
@@ -80,45 +58,73 @@
   <rect x="40" y="168" width="920" height="150" rx="2" fill="#0B0B0B" fill-opacity="0.45" stroke="#2A2623" stroke-opacity="0.5"/>
   <g transform="translate(60, 174)">
     <g fill="#88837D" class="font-mono" font-size="9.5">
-      <text x="36" y="12">Jan</text><text x="104" y="12">Feb</text><text x="172" y="12">Mar</text>
-      <text x="240" y="12">Apr</text><text x="308" y="12">May</text><text x="376" y="12">Jun</text>
-      <text x="444" y="12">Jul</text><text x="512" y="12">Aug</text><text x="580" y="12">Sep</text>
-      <text x="648" y="12">Oct</text><text x="716" y="12">Nov</text><text x="784" y="12">Dec</text>
+      <text x="36" y="12">Dec</text>
+      <text x="84" y="12">Jan</text>
+      <text x="164" y="12">Feb</text>
+      <text x="228" y="12">Mar</text>
+      <text x="292" y="12">Apr</text>
+      <text x="356" y="12">May</text>
+      <text x="436" y="12">Jun</text>
+      <text x="500" y="12">Jul</text>
+      <text x="564" y="12">Aug</text>
+      <text x="644" y="12">Sep</text>
+      <text x="708" y="12">Oct</text>
+      <text x="788" y="12">Nov</text>
     </g>
     <g fill="#88837D" class="font-mono" font-size="9.5">
       <text x="4" y="44">Mon</text><text x="4" y="76">Wed</text><text x="4" y="108">Fri</text>
     </g>
     <rect x="36" y="22" width="832" height="112" fill="url(#spectrum-base-grid)"/>
     <g fill="#4A140D">
-      <rect x="52" y="54" width="12" height="12" rx="2"/><rect x="84" y="70" width="12" height="12" rx="2"/>
-      <rect x="132" y="38" width="12" height="12" rx="2"/><rect x="196" y="86" width="12" height="12" rx="2"/>
-      <rect x="244" y="54" width="12" height="12" rx="2"/><rect x="292" y="102" width="12" height="12" rx="2"/>
-      <rect x="356" y="70" width="12" height="12" rx="2"/><rect x="420" y="38" width="12" height="12" rx="2"/>
-      <rect x="484" y="86" width="12" height="12" rx="2"/><rect x="548" y="54" width="12" height="12" rx="2"/>
-      <rect x="612" y="102" width="12" height="12" rx="2"/><rect x="676" y="70" width="12" height="12" rx="2"/>
-      <rect x="740" y="38" width="12" height="12" rx="2"/><rect x="804" y="86" width="12" height="12" rx="2"/>
+      <rect x="84" y="38" width="12" height="12" rx="2"/>
+      <rect x="164" y="86" width="12" height="12" rx="2"/>
+      <rect x="164" y="118" width="12" height="12" rx="2"/>
+      <rect x="212" y="70" width="12" height="12" rx="2"/>
+      <rect x="212" y="118" width="12" height="12" rx="2"/>
+      <rect x="228" y="102" width="12" height="12" rx="2"/>
+      <rect x="244" y="22" width="12" height="12" rx="2"/>
+      <rect x="260" y="54" width="12" height="12" rx="2"/>
+      <rect x="260" y="70" width="12" height="12" rx="2"/>
+      <rect x="276" y="54" width="12" height="12" rx="2"/>
+      <rect x="292" y="54" width="12" height="12" rx="2"/>
+      <rect x="292" y="118" width="12" height="12" rx="2"/>
+      <rect x="324" y="86" width="12" height="12" rx="2"/>
+      <rect x="436" y="70" width="12" height="12" rx="2"/>
+      <rect x="468" y="70" width="12" height="12" rx="2"/>
+      <rect x="468" y="118" width="12" height="12" rx="2"/>
+      <rect x="532" y="102" width="12" height="12" rx="2"/>
+      <rect x="644" y="102" width="12" height="12" rx="2"/>
+      <rect x="660" y="102" width="12" height="12" rx="2"/>
+      <rect x="852" y="70" width="12" height="12" rx="2"/>
     </g>
     <g fill="#A83220">
-      <rect x="100" y="54" width="12" height="12" rx="2"/><rect x="180" y="70" width="12" height="12" rx="2"/>
-      <rect x="260" y="38" width="12" height="12" rx="2"/><rect x="340" y="86" width="12" height="12" rx="2"/>
-      <rect x="436" y="54" width="12" height="12" rx="2"/><rect x="532" y="70" width="12" height="12" rx="2"/>
-      <rect x="628" y="38" width="12" height="12" rx="2"/><rect x="724" y="86" width="12" height="12" rx="2"/>
-      <rect x="820" y="54" width="12" height="12" rx="2"/>
+      <rect x="132" y="118" width="12" height="12" rx="2"/>
+      <rect x="148" y="38" width="12" height="12" rx="2"/>
+      <rect x="212" y="86" width="12" height="12" rx="2"/>
+      <rect x="244" y="70" width="12" height="12" rx="2"/>
+      <rect x="276" y="118" width="12" height="12" rx="2"/>
+      <rect x="324" y="54" width="12" height="12" rx="2"/>
+      <rect x="436" y="86" width="12" height="12" rx="2"/>
+      <rect x="436" y="102" width="12" height="12" rx="2"/>
+      <rect x="532" y="54" width="12" height="12" rx="2"/>
+      <rect x="580" y="86" width="12" height="12" rx="2"/>
+      <rect x="596" y="22" width="12" height="12" rx="2"/>
+      <rect x="628" y="86" width="12" height="12" rx="2"/>
+      <rect x="836" y="118" width="12" height="12" rx="2"/>
     </g>
     <g fill="#FF8C32">
-      <rect x="116" y="70" width="12" height="12" rx="2" class="anim-node-1"/>
-      <rect x="116" y="86" width="12" height="12" rx="2"/>
-      <rect x="276" y="54" width="12" height="12" rx="2" class="anim-node-2"/>
-      <rect x="372" y="54" width="12" height="12" rx="2"/>
-      <rect x="500" y="54" width="12" height="12" rx="2" class="anim-node-3"/>
-      <rect x="644" y="86" width="12" height="12" rx="2" class="anim-node-1"/>
-      <rect x="772" y="70" width="12" height="12" rx="2"/>
+      <rect x="532" y="86" width="12" height="12" rx="2" class="anim-node-2"/>
+      <rect x="580" y="102" width="12" height="12" rx="2" class="anim-node-2"/>
+      <rect x="612" y="118" width="12" height="12" rx="2" class="anim-node-1"/>
+      <rect x="660" y="22" width="12" height="12" rx="2" class="anim-node-1"/>
+      <rect x="852" y="54" width="12" height="12" rx="2" class="anim-node-1"/>
     </g>
     <g fill="#FFB45C">
-      <rect x="260" y="70" width="12" height="12" rx="2" class="anim-node-2"/>
-      <rect x="500" y="38" width="12" height="12" rx="2" class="anim-node-1"/>
-      <rect x="644" y="70" width="12" height="12" rx="2" class="anim-node-2"/>
-      <rect x="756" y="54" width="12" height="12" rx="2" class="anim-node-3"/>
+      <rect x="148" y="54" width="12" height="12" rx="2" class="anim-node-3"/>
+      <rect x="148" y="70" width="12" height="12" rx="2" class="anim-node-3"/>
+      <rect x="180" y="118" width="12" height="12" rx="2" class="anim-node-2"/>
+      <rect x="612" y="38" width="12" height="12" rx="2" class="anim-node-2"/>
+      <rect x="644" y="118" width="12" height="12" rx="2" class="anim-node-1"/>
     </g>
     <g class="anim-scan-sweep">
       <line x1="36" y1="20" x2="36" y2="136" stroke="#FFB45C" stroke-width="0.9" stroke-opacity="0.55"/>
@@ -127,7 +133,7 @@
 
   <!-- Bottom Calibration Scale -->
   <line x1="40" y1="330" x2="960" y2="330" stroke="#2A2623" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="40" y="348" class="font-mono" fill="#88837D" font-size="10.5">INSTRUMENT // GITHUB-ACTIVITY-GRAPH · LIVE EMBED TEMPLATE</text>
+  <text x="40" y="348" class="font-mono" fill="#88837D" font-size="10.5">INSTRUMENT // GITHUB.COM/MUDABEER · 147 CONTRIBUTIONS IN THE LAST YEAR</text>
   <text x="872" y="348" text-anchor="end" class="font-mono" fill="#88837D" font-size="10.5">LUMINOSITY SCALE</text>
   <rect x="884" y="338" width="12" height="12" rx="2" fill="#111111" stroke="#2A2623"/>
   <rect x="900" y="338" width="12" height="12" rx="2" fill="#4A140D"/>
