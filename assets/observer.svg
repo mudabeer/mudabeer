@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="100%" role="img" aria-label="01 // The Observer — Engineer's Research Notebook">
+  
+  <style>
+    .font-display { font-family: 'Mona Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-body { font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .font-editorial { font-family: 'Newsreader', Georgia, 'Times New Roman', serif; }
+    .font-chalk { font-family: 'Caveat', 'Comic Sans MS', cursive, sans-serif; }
+
+    @keyframes orbit-cw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbit-ccw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes dash-flow {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -120; }
+    }
+    @keyframes cursor-blink {
+      0%, 49% { fill: #FFB45C; opacity: 1; }
+      50%, 100% { fill: #FF8C32; opacity: 0.25; }
+    }
+    @keyframes node-pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes scan-sweep {
+      0% { transform: translateX(0px); opacity: 0.25; }
+      10% { opacity: 0.75; }
+      90% { opacity: 0.75; }
+      100% { transform: translateX(832px); opacity: 0.25; }
+    }
+    .anim-orbit-slow { animation: orbit-cw 68s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-orbit-med { animation: orbit-cw 40s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-orbit-ccw { animation: orbit-ccw 52s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-dash-flow { animation: dash-flow 20s linear infinite; }
+    .anim-dash-slow { animation: dash-flow 32s linear infinite; }
+    .anim-cursor { animation: cursor-blink 1.4s ease-in-out infinite; }
+    .anim-node-1 { animation: node-pulse 6s ease-in-out infinite; }
+    .anim-node-2 { animation: node-pulse 6s ease-in-out 2s infinite; }
+    .anim-node-3 { animation: node-pulse 6s ease-in-out 4s infinite; }
+    .anim-scan-sweep { animation: scan-sweep 18s linear infinite; }
+  </style>
+
+  <defs>
+    
+    <pattern id="chalkGrid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M 56 0 L 0 0 0 56" fill="none" stroke="#242424" stroke-opacity="0.55" stroke-width="1"/>
+    </pattern>
+
+    <radialGradient id="kernelWell" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#030303" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#A83220" stop-opacity="0.35"/>
+      <stop offset="80%" stop-color="#FF8C32" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#030303" stop-opacity="0"/>
+    </radialGradient>
+    <path id="stack-1" d="M 488 232 L 528 232"/>
+    <path id="stack-2" d="M 664 232 L 704 232"/>
+    <path id="stack-3" d="M 840 232 L 880 232"/>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="310" fill="#030303"/>
+  <rect x="0" y="0" width="1000" height="310" fill="url(#chalkGrid)"/>
+
+  <!-- Left Column -->
+  <text x="16" y="34" class="font-mono" fill="#FF8C32" font-size="11.5" letter-spacing="1.2">01 // THE OBSERVER</text>
+  <text x="16" y="76" class="font-chalk" fill="#E8E2DA" font-size="33" font-weight="600">Engineer’s Research</text>
+  <text x="16" y="112" class="font-chalk" fill="#E8E2DA" font-size="33" font-weight="600">Notebook</text>
+  <text x="16" y="146" class="font-mono" fill="#88837D" font-size="12">3rd-Year Computer Science Student</text>
+  <text x="16" y="178" class="font-chalk" fill="#FFB45C" font-size="19">build → experiment → debug → document</text>
+
+  <!-- Vertical Divider -->
+  <line x1="336" y1="20" x2="336" y2="280" stroke="#2A2623" stroke-opacity="0.55" stroke-width="1"/>
+
+  <!-- Right Column Copy -->
+  <text x="360" y="38" class="font-body" fill="#E8E2DA" font-size="15.5">I am a third-year Computer Science student focused on understanding how</text>
+  <text x="360" y="62" class="font-body" fill="#E8E2DA" font-size="15.5">systems, software, and abstractions work beneath the surface.</text>
+
+  <text x="360" y="96" class="font-body" fill="#B8B2AA" font-size="13.5">I learn by building practical software projects, experimenting with edge cases,</text>
+  <text x="360" y="117" class="font-body" fill="#B8B2AA" font-size="13.5">debugging runtimes, and documenting what I discover across programming, system</text>
+  <text x="360" y="138" class="font-body" fill="#B8B2AA" font-size="13.5">internals, software architecture, AI-assisted development, and spec-driven development.</text>
+
+  <!-- Execution Stack Diagram -->
+  <g>
+    <path d="M 360 200 Q 676 212, 940 232" fill="none" stroke="#242424" stroke-width="0.75" stroke-dasharray="3 5"/>
+    <path d="M 360 264 Q 676 252, 940 232" fill="none" stroke="#242424" stroke-width="0.75" stroke-dasharray="3 5"/>
+    <circle cx="940" cy="232" r="40" fill="url(#kernelWell)"/>
+    <circle cx="940" cy="232" r="34" fill="none" stroke="#A83220" stroke-width="0.7" stroke-dasharray="4 6" stroke-opacity="0.55" class="anim-orbit-slow"/>
+
+    <rect x="360" y="210" width="128" height="44" fill="#080808" stroke="#88837D" stroke-width="1"/>
+    <text x="424" y="236" text-anchor="middle" class="font-mono" fill="#E8E2DA" font-size="10.5">Source Code</text>
+
+    <path d="M 488 232 L 528 232" stroke="#FFB45C" stroke-width="1.1"/>
+    <polygon points="528,228 536,232 528,236" fill="#FFB45C"/>
+    <circle r="1.9" fill="#FFB45C"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#stack-1"/></animateMotion></circle>
+
+    <rect x="536" y="210" width="128" height="44" fill="#080808" stroke="#FFB45C" stroke-width="1"/>
+    <text x="600" y="236" text-anchor="middle" class="font-mono" fill="#FFB45C" font-size="10.5">Runtime / VM</text>
+
+    <path d="M 664 232 L 704 232" stroke="#FF8C32" stroke-width="1.1"/>
+    <polygon points="704,228 712,232 704,236" fill="#FF8C32"/>
+    <circle r="1.9" fill="#FF8C32"><animateMotion dur="3.4s" begin="-1s" repeatCount="indefinite"><mpath href="#stack-2"/></animateMotion></circle>
+
+    <rect x="712" y="210" width="128" height="44" fill="#111111" stroke="#FF8C32" stroke-width="1.1"/>
+    <text x="776" y="236" text-anchor="middle" class="font-mono" fill="#E8E2DA" font-size="10.5">Heap &amp; Stack</text>
+
+    <path d="M 840 232 L 880 232" stroke="#A83220" stroke-width="1.1" stroke-dasharray="3 2"/>
+    <polygon points="880,228 888,232 880,236" fill="#A83220"/>
+    <circle r="1.7" fill="#E8E2DA"><animateMotion dur="4.2s" begin="-2s" repeatCount="indefinite"><mpath href="#stack-3"/></animateMotion></circle>
+
+    <rect x="888" y="210" width="100" height="44" fill="#030303" stroke="#A83220" stroke-width="1"/>
+    <text x="938" y="236" text-anchor="middle" class="font-mono" fill="#FF8C32" font-size="10.5">OS Kernel</text>
+  </g>
+
+  <line x1="0" y1="309" x2="1000" y2="309" stroke="#2A2623" stroke-opacity="0.45" stroke-width="1"/>
+</svg>

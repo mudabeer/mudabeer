@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 54" width="300" height="54" role="img" aria-label="Email">
+  
+  <style>
+    .font-display { font-family: 'Mona Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-body { font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .font-editorial { font-family: 'Newsreader', Georgia, 'Times New Roman', serif; }
+    .font-chalk { font-family: 'Caveat', 'Comic Sans MS', cursive, sans-serif; }
+
+    @keyframes orbit-cw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbit-ccw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes dash-flow {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -120; }
+    }
+    @keyframes cursor-blink {
+      0%, 49% { fill: #FFB45C; opacity: 1; }
+      50%, 100% { fill: #FF8C32; opacity: 0.25; }
+    }
+    @keyframes node-pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes scan-sweep {
+      0% { transform: translateX(0px); opacity: 0.25; }
+      10% { opacity: 0.75; }
+      90% { opacity: 0.75; }
+      100% { transform: translateX(832px); opacity: 0.25; }
+    }
+    .anim-orbit-slow { animation: orbit-cw 68s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-orbit-med { animation: orbit-cw 40s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-orbit-ccw { animation: orbit-ccw 52s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-dash-flow { animation: dash-flow 20s linear infinite; }
+    .anim-dash-slow { animation: dash-flow 32s linear infinite; }
+    .anim-cursor { animation: cursor-blink 1.4s ease-in-out infinite; }
+    .anim-node-1 { animation: node-pulse 6s ease-in-out infinite; }
+    .anim-node-2 { animation: node-pulse 6s ease-in-out 2s infinite; }
+    .anim-node-3 { animation: node-pulse 6s ease-in-out 4s infinite; }
+    .anim-scan-sweep { animation: scan-sweep 18s linear infinite; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="299" height="53" rx="3" fill="#0B0B0B" stroke="#2A2623" stroke-width="1"/>
+  <g transform="translate(18, 17)" stroke="#FF8C32" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="10" r="3.5"/><path d="M 13.5 10 v 1.5 a 2 2 0 0 0 4 0 v -1.5 a 7.5 7.5 0 1 0 -3 6"/>
+  </g>
+  <text x="48" y="32" class="font-mono" fill="#E8E2DA" font-size="13.5" letter-spacing="0.4">Email</text>
+  <text x="282" y="31" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">SIG-03 ↗</text>
+</svg>

@@ -1,0 +1,312 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1058" width="100%" role="img" aria-label="03 // Coupled Systems: Builds &amp; Community">
+  
+  <style>
+    .font-display { font-family: 'Mona Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-body { font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .font-editorial { font-family: 'Newsreader', Georgia, 'Times New Roman', serif; }
+    .font-chalk { font-family: 'Caveat', 'Comic Sans MS', cursive, sans-serif; }
+
+    @keyframes orbit-cw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbit-ccw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes dash-flow {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -120; }
+    }
+    @keyframes cursor-blink {
+      0%, 49% { fill: #FFB45C; opacity: 1; }
+      50%, 100% { fill: #FF8C32; opacity: 0.25; }
+    }
+    @keyframes node-pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes scan-sweep {
+      0% { transform: translateX(0px); opacity: 0.25; }
+      10% { opacity: 0.75; }
+      90% { opacity: 0.75; }
+      100% { transform: translateX(832px); opacity: 0.25; }
+    }
+    .anim-orbit-slow { animation: orbit-cw 68s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-orbit-med { animation: orbit-cw 40s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-orbit-ccw { animation: orbit-ccw 52s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-dash-flow { animation: dash-flow 20s linear infinite; }
+    .anim-dash-slow { animation: dash-flow 32s linear infinite; }
+    .anim-cursor { animation: cursor-blink 1.4s ease-in-out infinite; }
+    .anim-node-1 { animation: node-pulse 6s ease-in-out infinite; }
+    .anim-node-2 { animation: node-pulse 6s ease-in-out 2s infinite; }
+    .anim-node-3 { animation: node-pulse 6s ease-in-out 4s infinite; }
+    .anim-scan-sweep { animation: scan-sweep 18s linear infinite; }
+  </style>
+
+  <defs>
+    
+    <pattern id="chalkGrid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M 56 0 L 0 0 0 56" fill="none" stroke="#242424" stroke-opacity="0.55" stroke-width="1"/>
+    </pattern>
+
+    <radialGradient id="rmsCoreWell" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#030303" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#FF8C32" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#030303" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nexusCoreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#030303" stop-opacity="1"/>
+      <stop offset="52%" stop-color="#030303" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#FFB45C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#030303" stop-opacity="0"/>
+    </radialGradient>
+    <path id="rms-req-path" d="M 148 110 L 206 110"/>
+    <path id="rms-res-path" d="M 214 128 L 156 128"/>
+    <path id="rms-db-path" d="M 360 117 L 414 117"/>
+    <path id="med-push-path" d="M 214 117 L 156 117"/>
+    <path id="med-db-path" d="M 360 117 L 414 117"/>
+    <path id="ttt-port-path" d="M 206 72 Q 279 34, 346 69"/>
+    <path id="nexus-edge-1" d="M 145 76 L 280 122 L 400 178"/>
+    <path id="nexus-edge-2" d="M 390 76 L 280 122 L 160 178"/>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="1058" fill="#030303"/>
+  <rect x="0" y="0" width="1000" height="1058" fill="url(#chalkGrid)"/>
+
+  <!-- Section Header -->
+  <text x="16" y="34" class="font-mono" fill="#FF8C32" font-size="11.5" letter-spacing="1.2">03 // COUPLED SYSTEMS: BUILDS &amp; COMMUNITY</text>
+  <text x="16" y="72" class="font-display" fill="#E8E2DA" font-size="32" font-weight="600" letter-spacing="-0.6">Interacting Computational &amp; Human Systems</text>
+  <text x="984" y="72" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">SYSTEM TOPOLOGY // BINARY COUPLING</text>
+
+  <!-- SYS-A: RMS -->
+  <g transform="translate(16, 98)">
+    <rect x="0" y="0" width="968" height="248" rx="2" fill="#0B0B0B" fill-opacity="0.55" stroke="#2A2623" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="24" y="42" class="font-mono" fill="#FFB45C" font-size="11">SYS-A // COMPUTATIONAL  ·  ROOMMATE WORKFLOWS</text>
+    <text x="24" y="74" class="font-display" fill="#E8E2DA" font-size="22" font-weight="600">RMS — Room Management System</text>
+    <text x="24" y="106" class="font-body" fill="#B8B2AA" font-size="13.5">A room and roommate management application coordinating</text>
+    <text x="24" y="126" class="font-body" fill="#B8B2AA" font-size="13.5">shared rooms, expenses and debt tracking, grocery</text>
+    <text x="24" y="146" class="font-body" fill="#B8B2AA" font-size="13.5">management, and roommate workflows.</text>
+
+    <!-- Pills -->
+    <g transform="translate(24, 174)">
+      <rect x="0" y="0" width="68" height="24" rx="2" fill="#030303" stroke="#2A2623"/><text x="34" y="16" text-anchor="middle" class="font-mono" fill="#FF8C32" font-size="11">Node.js</text>
+      <rect x="76" y="0" width="68" height="24" rx="2" fill="#030303" stroke="#2A2623"/><text x="110" y="16" text-anchor="middle" class="font-mono" fill="#FF8C32" font-size="11">Express</text>
+      <rect x="152" y="0" width="68" height="24" rx="2" fill="#030303" stroke="#2A2623"/><text x="186" y="16" text-anchor="middle" class="font-mono" fill="#FF8C32" font-size="11">MongoDB</text>
+      <rect x="228" y="0" width="56" height="24" rx="2" fill="#030303" stroke="#2A2623"/><text x="256" y="16" text-anchor="middle" class="font-mono" fill="#E8E2DA" font-size="11">React</text>
+    </g>
+
+    <line x1="392" y1="20" x2="392" y2="228" stroke="#2A2623" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- RMS Diagram -->
+    <g transform="translate(402, 14)">
+      <line x1="10" y1="22" x2="550" y2="22" stroke="#242424" stroke-width="0.6"/>
+      <text x="12" y="14" class="font-mono" fill="#88837D" font-size="9">TOPOLOGY // CLIENT → TRANSPORT → RUNTIME → PERSISTENCE</text>
+      <circle cx="287" cy="117" r="96" fill="url(#rmsCoreWell)"/>
+      <ellipse cx="287" cy="117" rx="112" ry="86" fill="none" stroke="#242424" stroke-width="0.7" stroke-dasharray="3 5"/>
+      <path d="M 82 44 Q 287 22, 485 44" fill="none" stroke="#242424" stroke-width="0.7" stroke-dasharray="2 5"/>
+      <path d="M 82 192 Q 287 212, 485 192" fill="none" stroke="#242424" stroke-width="0.7" stroke-dasharray="2 5"/>
+
+      <rect x="16" y="54" width="132" height="126" rx="2" fill="#030303" stroke="#FF8C32" stroke-width="1"/>
+      <text x="28" y="76" class="font-mono" fill="#FF8C32" font-size="10">01 CLIENT</text>
+      <line x1="28" y1="84" x2="136" y2="84" stroke="#242424" stroke-width="0.75"/>
+      <text x="28" y="106" class="font-mono" fill="#E8E2DA" font-size="11">React</text>
+      <text x="28" y="126" class="font-mono" fill="#B8B2AA" font-size="10">JavaScript</text>
+      <text x="28" y="156" class="font-mono" fill="#88837D" font-size="9">Rooms &amp; Groceries</text>
+
+      <path d="M 148 110 L 206 110" stroke="#FFB45C" stroke-width="1.25"/>
+      <polygon points="206,106 214,110 206,114" fill="#FFB45C"/>
+      <circle r="2" fill="#FFB45C" opacity="0.9"><animateMotion dur="3.5s" repeatCount="indefinite"><mpath href="#rms-req-path"/></animateMotion></circle>
+      <path d="M 214 128 L 156 128" stroke="#88837D" stroke-width="0.85" stroke-dasharray="3 3"/>
+      <polygon points="156,124 148,128 156,132" fill="#88837D"/>
+      <circle r="1.5" fill="#E8E2DA" opacity="0.75"><animateMotion dur="4.8s" begin="-1.2s" repeatCount="indefinite"><mpath href="#rms-res-path"/></animateMotion></circle>
+      <text x="180" y="99" text-anchor="middle" class="font-mono" fill="#FFB45C" font-size="9">API</text>
+
+      <rect x="214" y="42" width="146" height="150" rx="2" fill="#111111" stroke="#FFB45C" stroke-width="1.25"/>
+      <text x="226" y="64" class="font-mono" fill="#FFB45C" font-size="10">02 RUNTIME</text>
+      <line x1="226" y1="72" x2="348" y2="72" stroke="#242424" stroke-width="0.75"/>
+      <text x="226" y="94" class="font-mono" fill="#E8E2DA" font-size="11">Node.js</text>
+      <text x="226" y="114" class="font-mono" fill="#E8E2DA" font-size="11">Express</text>
+      <text x="226" y="142" class="font-mono" fill="#B8B2AA" font-size="9">• Shared Rooms</text>
+      <text x="226" y="158" class="font-mono" fill="#B8B2AA" font-size="9">• Expense &amp; Debt</text>
+      <text x="226" y="174" class="font-mono" fill="#B8B2AA" font-size="9">• Grocery Flows</text>
+
+      <path d="M 360 117 L 414 117" stroke="#A83220" stroke-width="1.25" stroke-dasharray="3 2"/>
+      <polygon points="414,113 422,117 414,121" fill="#A83220"/>
+      <circle r="2" fill="#FF8C32" opacity="0.85"><animateMotion dur="4.5s" begin="-1.5s" repeatCount="indefinite"><mpath href="#rms-db-path"/></animateMotion></circle>
+      <text x="390" y="106" text-anchor="middle" class="font-mono" fill="#FF8C32" font-size="9">STORE</text>
+
+      <rect x="422" y="54" width="126" height="126" rx="2" fill="#030303" stroke="#A83220" stroke-width="1"/>
+      <text x="434" y="76" class="font-mono" fill="#FF8C32" font-size="10">03 DATA</text>
+      <line x1="434" y1="84" x2="536" y2="84" stroke="#242424" stroke-width="0.75"/>
+      <text x="434" y="106" class="font-mono" fill="#E8E2DA" font-size="11">MongoDB</text>
+      <text x="434" y="126" class="font-mono" fill="#B8B2AA" font-size="10">Collections</text>
+      <text x="434" y="156" class="font-mono" fill="#88837D" font-size="9">Roommate State</text>
+    </g>
+  </g>
+
+  <!-- SYS-B: MediTrack -->
+  <g transform="translate(16, 366)">
+    <rect x="0" y="0" width="968" height="248" rx="2" fill="#0B0B0B" fill-opacity="0.55" stroke="#2A2623" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="24" y="40" class="font-mono" fill="#FFB45C" font-size="11">SYS-B // FULL-STACK  ·  HEALTHCARE SCHEDULER</text>
+    <text x="24" y="70" class="font-display" fill="#E8E2DA" font-size="22" font-weight="600">MediTrack — Medicine Management</text>
+    <text x="24" y="100" class="font-body" fill="#B8B2AA" font-size="13.5">A Flask web application for managing personal medicine</text>
+    <text x="24" y="120" class="font-body" fill="#B8B2AA" font-size="13.5">schedules, recurring reminders, dashboard analytics,</text>
+    <text x="24" y="140" class="font-body" fill="#B8B2AA" font-size="13.5">background scheduling, and browser notifications.</text>
+
+    <!-- Pills -->
+    <g transform="translate(24, 164)">
+      <rect x="0" y="0" width="62" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="31" y="15" text-anchor="middle" class="font-mono" fill="#FF8C32" font-size="11">Python</text>
+      <rect x="70" y="0" width="56" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="98" y="15" text-anchor="middle" class="font-mono" fill="#FF8C32" font-size="11">Flask</text>
+      <rect x="134" y="0" width="56" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="162" y="15" text-anchor="middle" class="font-mono" fill="#FF8C32" font-size="11">MySQL</text>
+      <rect x="198" y="0" width="94" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="245" y="15" text-anchor="middle" class="font-mono" fill="#FFB45C" font-size="11">APScheduler</text>
+
+      <rect x="0" y="30" width="76" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="38" y="45" text-anchor="middle" class="font-mono" fill="#FFB45C" font-size="11">SocketIO</text>
+      <rect x="84" y="30" width="74" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="121" y="45" text-anchor="middle" class="font-mono" fill="#E8E2DA" font-size="11">Chart.js</text>
+      <rect x="166" y="30" width="84" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="208" y="45" text-anchor="middle" class="font-mono" fill="#E8E2DA" font-size="11">Bootstrap</text>
+      <rect x="258" y="30" width="38" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="277" y="45" text-anchor="middle" class="font-mono" fill="#E8E2DA" font-size="11">JS</text>
+    </g>
+
+    <line x1="392" y1="20" x2="392" y2="228" stroke="#2A2623" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- MediTrack Diagram -->
+    <g transform="translate(402, 14)">
+      <line x1="10" y1="22" x2="550" y2="22" stroke="#242424" stroke-width="0.6"/>
+      <text x="12" y="14" class="font-mono" fill="#88837D" font-size="9">TOPOLOGY // SCHEDULER → REALTIME → PERSISTENCE</text>
+      <circle cx="287" cy="117" r="96" fill="url(#rmsCoreWell)"/>
+      <ellipse cx="287" cy="117" rx="112" ry="86" fill="none" stroke="#242424" stroke-width="0.7" stroke-dasharray="3 5"/>
+
+      <rect x="16" y="54" width="132" height="126" rx="2" fill="#030303" stroke="#FF8C32" stroke-width="1"/>
+      <text x="28" y="76" class="font-mono" fill="#FF8C32" font-size="10">01 CLIENT</text>
+      <line x1="28" y1="84" x2="136" y2="84" stroke="#242424" stroke-width="0.75"/>
+      <text x="28" y="106" class="font-mono" fill="#E8E2DA" font-size="11">Bootstrap</text>
+      <text x="28" y="126" class="font-mono" fill="#B8B2AA" font-size="10">Chart.js</text>
+      <text x="28" y="156" class="font-mono" fill="#88837D" font-size="9">Browser Alerts</text>
+
+      <path d="M 214 117 L 156 117" stroke="#FFB45C" stroke-width="1.25"/>
+      <polygon points="156,113 148,117 156,121" fill="#FFB45C"/>
+      <circle r="2" fill="#FFB45C" opacity="0.9"><animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#med-push-path"/></animateMotion></circle>
+      <text x="180" y="105" text-anchor="middle" class="font-mono" fill="#FFB45C" font-size="9">PUSH</text>
+
+      <rect x="214" y="42" width="146" height="150" rx="2" fill="#111111" stroke="#FFB45C" stroke-width="1.25"/>
+      <text x="226" y="64" class="font-mono" fill="#FFB45C" font-size="10">02 RUNTIME</text>
+      <line x1="226" y1="72" x2="348" y2="72" stroke="#242424" stroke-width="0.75"/>
+      <text x="226" y="94" class="font-mono" fill="#E8E2DA" font-size="11">Python · Flask</text>
+      <text x="226" y="114" class="font-mono" fill="#E8E2DA" font-size="11">APScheduler</text>
+      <text x="226" y="142" class="font-mono" fill="#B8B2AA" font-size="9">• Flask-SocketIO</text>
+      <text x="226" y="158" class="font-mono" fill="#B8B2AA" font-size="9">• Werkzeug Auth</text>
+      <text x="226" y="174" class="font-mono" fill="#B8B2AA" font-size="9">• Cron Reminders</text>
+
+      <path d="M 360 117 L 414 117" stroke="#A83220" stroke-width="1.25" stroke-dasharray="3 2"/>
+      <polygon points="414,113 422,117 414,121" fill="#A83220"/>
+      <circle r="2" fill="#FF8C32" opacity="0.85"><animateMotion dur="4.5s" begin="-1.5s" repeatCount="indefinite"><mpath href="#med-db-path"/></animateMotion></circle>
+      <text x="390" y="106" text-anchor="middle" class="font-mono" fill="#FF8C32" font-size="9">SQL</text>
+
+      <rect x="422" y="54" width="126" height="126" rx="2" fill="#030303" stroke="#A83220" stroke-width="1"/>
+      <text x="434" y="76" class="font-mono" fill="#FF8C32" font-size="10">03 DATA</text>
+      <line x1="434" y1="84" x2="536" y2="84" stroke="#242424" stroke-width="0.75"/>
+      <text x="434" y="106" class="font-mono" fill="#E8E2DA" font-size="11">MySQL</text>
+      <text x="434" y="126" class="font-mono" fill="#B8B2AA" font-size="10">Connector/Py</text>
+      <text x="434" y="156" fill="#88837D" class="font-mono" font-size="9">Schedules &amp; Auth</text>
+    </g>
+  </g>
+
+  <!-- SYS-C: Tic-Tac-Toe -->
+  <g transform="translate(16, 634)">
+    <rect x="0" y="0" width="968" height="162" rx="2" fill="#0B0B0B" fill-opacity="0.55" stroke="#2A2623" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="24" y="34" class="font-mono" fill="#FFB45C" font-size="11">SYS-C // PORTED GAME  ·  DESKTOP → BROWSER</text>
+    <text x="24" y="64" class="font-display" fill="#E8E2DA" font-size="22" font-weight="600">Tic-Tac-Toe</text>
+    <text x="24" y="92" class="font-body" fill="#B8B2AA" font-size="13.5">A game originally built using Python and Pygame, later</text>
+    <text x="24" y="112" class="font-body" fill="#B8B2AA" font-size="13.5">converted into a browser game using HTML, CSS, and JavaScript.</text>
+    <g transform="translate(24, 126)">
+      <rect x="0" y="0" width="62" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="31" y="15" text-anchor="middle" class="font-mono" fill="#FF8C32" font-size="11">Python</text>
+      <rect x="70" y="0" width="84" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="112" y="15" text-anchor="middle" class="font-mono" fill="#E8E2DA" font-size="11">JavaScript</text>
+    </g>
+
+    <line x1="392" y1="18" x2="392" y2="144" stroke="#2A2623" stroke-opacity="0.45" stroke-width="1"/>
+
+    <g transform="translate(402, 22)">
+      <line x1="10" y1="20" x2="550" y2="20" stroke="#242424" stroke-width="0.6"/>
+      <text x="12" y="12" class="font-mono" fill="#88837D" font-size="9">MIGRATION // ORBITAL TRANSFER: DESKTOP → BROWSER</text>
+      <line x1="206" y1="74" x2="352" y2="74" stroke="#242424" stroke-width="0.7" stroke-dasharray="2 4"/>
+
+      <rect x="16" y="42" width="190" height="60" rx="2" fill="#030303" stroke="#88837D" stroke-width="1"/>
+      <text x="28" y="64" class="font-mono" fill="#FFB45C" font-size="10">01 DESKTOP</text>
+      <text x="28" y="84" class="font-mono" fill="#E8E2DA" font-size="11">Python + Pygame</text>
+
+      <path d="M 206 72 Q 279 34, 346 69" fill="none" stroke="#FF8C32" stroke-width="1.25" stroke-dasharray="4 3"/>
+      <polygon points="344,64 352,72 340,72" fill="#FF8C32"/>
+      <circle r="2.2" fill="#FFB45C" opacity="0.9"><animateMotion dur="4.2s" repeatCount="indefinite"><mpath href="#ttt-port-path"/></animateMotion></circle>
+      <text x="279" y="38" text-anchor="middle" class="font-chalk" fill="#FFB45C" font-size="15">ported to browser</text>
+
+      <rect x="352" y="42" width="192" height="60" rx="2" fill="#111111" stroke="#FF8C32" stroke-width="1"/>
+      <text x="364" y="64" class="font-mono" fill="#FF8C32" font-size="10">02 BROWSER</text>
+      <text x="364" y="84" class="font-mono" fill="#E8E2DA" font-size="11">HTML · CSS · JavaScript</text>
+    </g>
+  </g>
+
+  <!-- SYS-D: NEXUS -->
+  <g transform="translate(16, 816)">
+    <rect x="0" y="0" width="968" height="226" rx="2" fill="#0B0B0B" fill-opacity="0.55" stroke="#2A2623" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Left Diagram -->
+    <g transform="translate(12, 4)">
+      <line x1="10" y1="22" x2="550" y2="22" stroke="#242424" stroke-width="0.6"/>
+      <text x="12" y="14" class="font-mono" fill="#88837D" font-size="9">RESONANCE // DISTRIBUTED PEER ENGINEERING GRAPH</text>
+
+      <circle cx="280" cy="122" r="84" fill="none" stroke="#A83220" stroke-width="0.75" stroke-dasharray="3 5" stroke-opacity="0.65" class="anim-orbit-slow"/>
+      <circle cx="280" cy="122" r="46" fill="none" stroke="#FFB45C" stroke-width="0.6" stroke-dasharray="6 10" stroke-opacity="0.45" class="anim-orbit-ccw"/>
+
+      <g stroke="#A83220" stroke-width="1" stroke-opacity="0.55">
+        <line x1="280" y1="122" x2="145" y2="76"/>
+        <line x1="280" y1="122" x2="390" y2="76"/>
+        <line x1="280" y1="122" x2="160" y2="178"/>
+        <line x1="280" y1="122" x2="400" y2="178"/>
+        <line x1="145" y1="76" x2="390" y2="76" stroke-dasharray="2 4"/>
+        <line x1="145" y1="76" x2="160" y2="178" stroke-dasharray="2 4"/>
+        <line x1="390" y1="76" x2="400" y2="178" stroke-dasharray="2 4"/>
+      </g>
+
+      <circle r="1.8" fill="#FFB45C" opacity="0.9"><animateMotion dur="5.5s" repeatCount="indefinite"><mpath href="#nexus-edge-1"/></animateMotion></circle>
+      <circle r="1.8" fill="#E8E2DA" opacity="0.8"><animateMotion dur="6.8s" begin="-2.4s" repeatCount="indefinite"><mpath href="#nexus-edge-2"/></animateMotion></circle>
+
+      <circle cx="280" cy="122" r="34" fill="url(#nexusCoreGlow)" class="anim-node-1"/>
+      <circle cx="280" cy="122" r="20" fill="#030303" stroke="#FF8C32" stroke-width="1.5"/>
+      <circle cx="280" cy="122" r="11" fill="#030303" stroke="#FFB45C" stroke-width="0.75" stroke-opacity="0.65"/>
+      <text x="280" y="158" text-anchor="middle" class="font-mono" fill="#E8E2DA" font-size="10">NEXUS // SCET</text>
+
+      <circle cx="145" cy="76" r="8" fill="#030303" stroke="#FF8C32" stroke-width="1.5" class="anim-node-1"/>
+      <text x="128" y="72" text-anchor="end" class="font-mono" fill="#FF8C32" font-size="10">Technical Learning</text>
+
+      <circle cx="390" cy="76" r="8" fill="#030303" stroke="#FF8C32" stroke-width="1.5" class="anim-node-2"/>
+      <text x="406" y="72" class="font-mono" fill="#FF8C32" font-size="10">Engineering Leadership</text>
+
+      <circle cx="160" cy="178" r="8" fill="#030303" stroke="#FFB45C" stroke-width="1.5" class="anim-node-3"/>
+      <text x="142" y="182" text-anchor="end" class="font-mono" fill="#FFB45C" font-size="10">Collaboration</text>
+
+      <circle cx="400" cy="178" r="8" fill="#030303" stroke="#FFB45C" stroke-width="1.5" class="anim-node-2"/>
+      <text x="418" y="182" class="font-mono" fill="#FFB45C" font-size="10">Contribution</text>
+    </g>
+
+    <line x1="572" y1="20" x2="572" y2="206" stroke="#2A2623" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Right Text -->
+    <g transform="translate(596, 0)">
+      <text x="0" y="40" class="font-mono" fill="#FF8C32" font-size="11">SYS-D // COMMUNITY  ·  COUPLED NETWORK</text>
+      <text x="0" y="72" class="font-display" fill="#E8E2DA" font-size="22" font-weight="600">NEXUS Coding Club — SCET</text>
+      <text x="0" y="102" class="font-body" fill="#B8B2AA" font-size="13.5">A student-led coding community focused on technical</text>
+      <text x="0" y="122" class="font-body" fill="#B8B2AA" font-size="13.5">learning, collaboration, contribution, and</text>
+      <text x="0" y="142" class="font-body" fill="#B8B2AA" font-size="13.5">engineering leadership.</text>
+
+      <g transform="translate(0, 162)">
+        <rect x="0" y="0" width="136" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="68" y="15" text-anchor="middle" class="font-mono" fill="#FFB45C" font-size="10.5">Technical Learning</text>
+        <rect x="144" y="0" width="160" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="224" y="15" text-anchor="middle" class="font-mono" fill="#FFB45C" font-size="10.5">Engineering Leadership</text>
+        <rect x="0" y="28" width="106" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="53" y="43" text-anchor="middle" class="font-mono" fill="#E8E2DA" font-size="10.5">Collaboration</text>
+        <rect x="114" y="28" width="100" height="22" rx="2" fill="#030303" stroke="#2A2623"/><text x="164" y="43" text-anchor="middle" class="font-mono" fill="#E8E2DA" font-size="10.5">Contribution</text>
+      </g>
+    </g>
+  </g>
+
+  <line x1="0" y1="1057" x2="1000" y2="1057" stroke="#2A2623" stroke-opacity="0.45" stroke-width="1"/>
+</svg>

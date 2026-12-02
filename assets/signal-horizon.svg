@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 146" width="100%" role="img" aria-label="05 // Outbound Signals — Signal Horizon">
+  
+  <style>
+    .font-display { font-family: 'Mona Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-body { font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .font-editorial { font-family: 'Newsreader', Georgia, 'Times New Roman', serif; }
+    .font-chalk { font-family: 'Caveat', 'Comic Sans MS', cursive, sans-serif; }
+
+    @keyframes orbit-cw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbit-ccw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes dash-flow {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -120; }
+    }
+    @keyframes cursor-blink {
+      0%, 49% { fill: #FFB45C; opacity: 1; }
+      50%, 100% { fill: #FF8C32; opacity: 0.25; }
+    }
+    @keyframes node-pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes scan-sweep {
+      0% { transform: translateX(0px); opacity: 0.25; }
+      10% { opacity: 0.75; }
+      90% { opacity: 0.75; }
+      100% { transform: translateX(832px); opacity: 0.25; }
+    }
+    .anim-orbit-slow { animation: orbit-cw 68s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-orbit-med { animation: orbit-cw 40s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-orbit-ccw { animation: orbit-ccw 52s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-dash-flow { animation: dash-flow 20s linear infinite; }
+    .anim-dash-slow { animation: dash-flow 32s linear infinite; }
+    .anim-cursor { animation: cursor-blink 1.4s ease-in-out infinite; }
+    .anim-node-1 { animation: node-pulse 6s ease-in-out infinite; }
+    .anim-node-2 { animation: node-pulse 6s ease-in-out 2s infinite; }
+    .anim-node-3 { animation: node-pulse 6s ease-in-out 4s infinite; }
+    .anim-scan-sweep { animation: scan-sweep 18s linear infinite; }
+  </style>
+
+  <defs>
+    
+    <pattern id="chalkGrid" width="56" height="56" patternUnits="userSpaceOnUse">
+      <path d="M 56 0 L 0 0 0 56" fill="none" stroke="#242424" stroke-opacity="0.55" stroke-width="1"/>
+    </pattern>
+
+    <path id="signal-arc-fwd" d="M 150 24 Q 305 6, 460 24 T 770 24"/>
+    <path id="signal-arc-rev" d="M 770 24 Q 615 42, 460 24 T 150 24"/>
+  </defs>
+
+  <rect x="0" y="0" width="1000" height="146" fill="#030303"/>
+  <rect x="0" y="0" width="1000" height="146" fill="url(#chalkGrid)"/>
+
+  <text x="16" y="30" class="font-mono" fill="#FF8C32" font-size="11.5" letter-spacing="1.2">05 // OUTBOUND SIGNALS</text>
+  <text x="16" y="62" class="font-display" fill="#E8E2DA" font-size="24" font-weight="500">Signal Horizon</text>
+  <text x="984" y="62" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">TRANSMISSION READY // 3 CHANNELS</text>
+
+  <g transform="translate(40, 86)">
+    <line x1="0" y1="24" x2="920" y2="24" stroke="#242424" stroke-width="0.75" stroke-dasharray="3 5"/>
+    <path d="M 60 36 Q 460 8, 860 36" fill="none" stroke="#242424" stroke-width="0.7"/>
+    <path d="M 150 24 Q 305 6, 460 24 T 770 24" fill="none" stroke="#FF8C32" stroke-width="0.85" stroke-dasharray="3 4" stroke-opacity="0.65"/>
+    <path d="M 770 24 Q 615 42, 460 24 T 150 24" fill="none" stroke="#A83220" stroke-width="0.7" stroke-dasharray="2 5" stroke-opacity="0.55"/>
+    <circle cx="150" cy="24" r="3.5" fill="#030303" stroke="#FFB45C" stroke-width="1.5" class="anim-node-1"/>
+    <circle cx="460" cy="24" r="4" fill="#030303" stroke="#FF8C32" stroke-width="1.5" class="anim-node-2"/>
+    <circle cx="770" cy="24" r="3.5" fill="#030303" stroke="#A83220" stroke-width="1.5" class="anim-node-3"/>
+    <circle r="2.2" fill="#FFB45C" opacity="0.9"><animateMotion dur="6s" repeatCount="indefinite"><mpath href="#signal-arc-fwd"/></animateMotion></circle>
+    <circle r="1.8" fill="#E8E2DA" opacity="0.75"><animateMotion dur="8.5s" begin="-3s" repeatCount="indefinite"><mpath href="#signal-arc-rev"/></animateMotion></circle>
+  </g>
+</svg>

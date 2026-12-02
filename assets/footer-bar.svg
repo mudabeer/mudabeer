@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 44" width="100%" role="img" aria-label="Observer — Mohammad Mudabeer">
+  
+  <style>
+    .font-display { font-family: 'Mona Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-body { font-family: 'Commissioner', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .font-editorial { font-family: 'Newsreader', Georgia, 'Times New Roman', serif; }
+    .font-chalk { font-family: 'Caveat', 'Comic Sans MS', cursive, sans-serif; }
+
+    @keyframes orbit-cw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbit-ccw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes dash-flow {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: -120; }
+    }
+    @keyframes cursor-blink {
+      0%, 49% { fill: #FFB45C; opacity: 1; }
+      50%, 100% { fill: #FF8C32; opacity: 0.25; }
+    }
+    @keyframes node-pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes scan-sweep {
+      0% { transform: translateX(0px); opacity: 0.25; }
+      10% { opacity: 0.75; }
+      90% { opacity: 0.75; }
+      100% { transform: translateX(832px); opacity: 0.25; }
+    }
+    .anim-orbit-slow { animation: orbit-cw 68s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-orbit-med { animation: orbit-cw 40s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-orbit-ccw { animation: orbit-ccw 52s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .anim-dash-flow { animation: dash-flow 20s linear infinite; }
+    .anim-dash-slow { animation: dash-flow 32s linear infinite; }
+    .anim-cursor { animation: cursor-blink 1.4s ease-in-out infinite; }
+    .anim-node-1 { animation: node-pulse 6s ease-in-out infinite; }
+    .anim-node-2 { animation: node-pulse 6s ease-in-out 2s infinite; }
+    .anim-node-3 { animation: node-pulse 6s ease-in-out 4s infinite; }
+    .anim-scan-sweep { animation: scan-sweep 18s linear infinite; }
+  </style>
+
+  <rect x="0" y="0" width="1000" height="44" fill="#030303"/>
+  <line x1="16" y1="4" x2="984" y2="4" stroke="#2A2623" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="16" y="28" class="font-mono" fill="#88837D" font-size="11.5">OBSERVER // MOHAMMAD MUDABEER</text>
+  <text x="984" y="28" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">README DESIGN EXPLORATION · SVG + RASTER PLATE READY</text>
+</svg>
