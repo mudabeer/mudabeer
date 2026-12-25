@@ -50,5 +50,5 @@
     <circle cx="10" cy="10" r="3"/><circle cx="4" cy="4" r="2"/><circle cx="16" cy="4" r="2"/><circle cx="16" cy="16" r="2"/><line x1="5.5" y1="5.5" x2="8" y2="8"/><line x1="14.5" y1="5.5" x2="12" y2="8"/><line x1="14.5" y1="14.5" x2="12" y2="12"/>
   </g>
   <text x="48" y="32" class="font-mono" fill="#E8E2DA" font-size="13.5" letter-spacing="0.4">LinkedIn</text>
-  <text x="282" y="31" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">SIG-02 ↗</text>
+  <text x="282" y="31" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">↗</text>
 </svg>

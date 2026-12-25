@@ -47,6 +47,5 @@
 
   <rect x="0" y="0" width="1000" height="44" fill="#030303"/>
   <line x1="16" y1="4" x2="984" y2="4" stroke="#2A2623" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="16" y="28" class="font-mono" fill="#88837D" font-size="11.5">OBSERVER // MOHAMMAD MUDABEER</text>
-  <text x="984" y="28" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">README DESIGN EXPLORATION · SVG + RASTER PLATE READY</text>
+  <text x="16" y="28" class="font-mono" fill="#88837D" font-size="11.5">MOHAMMAD MUDABEER</text>
 </svg>

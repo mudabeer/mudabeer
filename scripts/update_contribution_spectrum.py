@@ -98,7 +98,7 @@ def build_svg(username: str, total_count: int, days: list[tuple[dt.date, str]]) 
         groups_svg.append(f'    <g fill="{color}">\n      {inner}\n    </g>')
     cells_svg = "\n".join(groups_svg)
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="100%" role="img" aria-label="04 // Contribution Spectrum — {username} ({total_count} contributions in the last year)">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="100%" role="img" aria-label="Contribution Spectrum — {username} ({total_count} contributions in the last year)">
   <style>
     .font-display {{ font-family: 'Mona Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }}
     .font-mono {{ font-family: 'Fragment Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }}
@@ -137,9 +137,7 @@ def build_svg(username: str, total_count: int, days: list[tuple[dt.date, str]]) 
   <rect x="0" y="0" width="1000" height="380" fill="#030303"/>
   <rect x="0" y="0" width="1000" height="380" fill="url(#chalkGrid)"/>
 
-  <text x="16" y="34" class="font-mono" fill="#FF8C32" font-size="11.5" letter-spacing="1.2">04 // CONTRIBUTION SPECTRUM</text>
   <text x="16" y="72" class="font-display" fill="#E8E2DA" font-size="32" font-weight="600" letter-spacing="-0.6">Temporal Activity Aperture</text>
-  <text x="984" y="72" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">52-WEEK SPECTRAL FRAME // LIVE GITHUB DATA</text>
 
   <!-- Outer Frame -->
   <rect x="16" y="96" width="968" height="266" rx="2" fill="#030303" stroke="#2A2623" stroke-opacity="0.6" stroke-width="1"/>
@@ -149,9 +147,6 @@ def build_svg(username: str, total_count: int, days: list[tuple[dt.date, str]]) 
     <line x1="0" y1="36" x2="920" y2="36" stroke="#242424" stroke-width="0.75"/>
     <path d="M 0 24 Q 115 6, 230 24 T 460 24 T 690 24 T 920 24" fill="none" stroke="#FF8C32" stroke-width="1" stroke-dasharray="18 6" stroke-opacity="0.6" class="anim-dash-flow"/>
     <path d="M 0 24 Q 76 38, 153 24 T 306 24 T 460 24 T 613 24 T 766 24 T 920 24" fill="none" stroke="#A83220" stroke-width="0.85" stroke-dasharray="10 8" stroke-opacity="0.6" class="anim-dash-slow"/>
-    <text x="4" y="12" class="font-mono" fill="#88837D" font-size="9.5">λ 620nm · T-52W</text>
-    <text x="460" y="12" text-anchor="middle" class="font-mono" fill="#FFB45C" font-size="9.5">THERMAL ACCRETION SPECTRUM</text>
-    <text x="916" y="12" text-anchor="end" class="font-mono" fill="#88837D" font-size="9.5">T-00W · PRESENT</text>
   </g>
 
   <!-- Matrix Box -->
@@ -172,8 +167,8 @@ def build_svg(username: str, total_count: int, days: list[tuple[dt.date, str]]) 
 
   <!-- Bottom Calibration Scale -->
   <line x1="40" y1="330" x2="960" y2="330" stroke="#2A2623" stroke-opacity="0.35" stroke-width="1"/>
-  <text x="40" y="348" class="font-mono" fill="#88837D" font-size="10.5">INSTRUMENT // GITHUB.COM/{username.upper()} · {total_count} CONTRIBUTIONS IN THE LAST YEAR</text>
-  <text x="872" y="348" text-anchor="end" class="font-mono" fill="#88837D" font-size="10.5">LUMINOSITY SCALE</text>
+  <text x="40" y="348" class="font-mono" fill="#88837D" font-size="10.5">{total_count} contributions in the last year</text>
+  <text x="872" y="348" text-anchor="end" class="font-mono" fill="#88837D" font-size="10.5">Less</text>
   <rect x="884" y="338" width="12" height="12" rx="2" fill="#111111" stroke="#2A2623"/>
   <rect x="900" y="338" width="12" height="12" rx="2" fill="#4A140D"/>
   <rect x="916" y="338" width="12" height="12" rx="2" fill="#A83220"/>

@@ -7,6 +7,6 @@
     <path d="M 3 3 L 17 17 M 17 3 L 11 9 M 9 11 L 3 17"/>
   </g>
   <text x="48" y="32" class="font-mono" fill="#E8E2DA" font-size="13.5" letter-spacing="0.4">X</text>
-  <text x="282" y="31" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">SIG-01 ↗</text>
+  <text x="282" y="31" text-anchor="end" class="font-mono" fill="#88837D" font-size="11.5">↗</text>
 </svg>
 
